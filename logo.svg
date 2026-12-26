@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+<defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#3e9be8"/><stop offset="1" stop-color="#123b72"/></linearGradient></defs>
+<rect x="5" y="5" width="150" height="150" rx="28" fill="#fff"/>
+<path d="M23 55 Q48 40 79 58 Q110 40 137 55 L137 112 Q108 99 80 119 Q51 99 23 112Z" fill="url(#b)" stroke="#123b72" stroke-width="4"/>
+<path d="M80 59V117" stroke="#fff" stroke-width="4"/>
+<path d="M34 66 Q54 59 70 70 M34 80 Q54 73 70 84 M90 70 Q108 59 126 66 M90 84 Q108 73 126 80" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+<g transform="rotate(-35 91 48)"><rect x="82" y="15" width="16" height="62" rx="5" fill="#2d83cf" stroke="#123b72" stroke-width="3"/><path d="M82 15L90 2L98 15Z" fill="#e8c28a" stroke="#123b72" stroke-width="2"/><path d="M90 2L93 9L87 9Z" fill="#26364a"/><rect x="82" y="15" width="16" height="9" fill="#dcecff"/></g>
+<text x="80" y="139" text-anchor="middle" font-family="Arial" font-weight="bold" font-size="13" fill="#123b72">FICHEPRO</text>
+</svg>
