@@ -1,1 +1,15 @@
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <title>FichePro Éducation</title>
+  <rect width="160" height="160" rx="28" fill="#ffffff"/>
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3e9be8"/>
+      <stop offset="100%" stop-color="#123b72"/>
+    </linearGradient>
+  </defs>
+  <path d="M28 48 Q48 35 80 55 Q112 35 132 48 V105 Q105 94 80 112 Q55 94 28 105 Z" fill="url(#blue)"/>
+  <path d="M80 55 V112" stroke="#ffffff" stroke-width="4" fill="none"/>
+  <path d="M96 39 L124 12 L137 25 L109 53 Z" fill="#f4b942"/>
+  <path d="M96 39 L109 53" stroke="#123b72" stroke-width="3"/>
+  <text x="80" y="137" text-anchor="middle" font-family="Arial" font-size="17" font-weight="bold" fill="#123b72">FICHEPRO</text>
+</svg>
