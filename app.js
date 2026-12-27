@@ -23,7 +23,8 @@ form.addEventListener("submit", function(e) {
   const title = get("title");
   const objective = get("objective");
   const sessions = Number(get("sessions"));
-  const materials = get("materials");const trace = get("trace");
+  const materials = get("materials");
+  const trace = get("trace");
 
   if (!activity || !title || !objective) {
     alert("Veuillez remplir l'activité, le titre et l'objectif.");
