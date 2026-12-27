@@ -37,7 +37,7 @@ form.addEventListener("submit", function(e) {
     ["Analyse / Réflexion", "Pose des questions et fait comparer les réponses.", "Analysent et expliquent."],
     ["Institutionnalisation", "Fait formuler et explique la règle.", "Formulent et retiennent la règle."],
     ["Synthèse / Trace écrite", "Fait formuler la règle et écrit la trace écrite au tableau.", "Formulent la synthèse, lisent et copient la trace écrite dans leurs cahiers."],"Application", "Propose des exercices progressifs.", "Résolvent les exercices."],
-    ["Évaluation", "Propose une tâche individuelle.", "Réalisent le travail individuellement."]
+    ["Application", "Propose des exercices progressifs pour vérifier la compréhension.", "Résolvent les exercices individuellement puis corrigent."],["Évaluation", "Propose une tâche individuelle.", "Réalisent le travail individuellement."]
   ];
 
   let content = `
