@@ -31,21 +31,15 @@ form.addEventListener("submit", function(e) {
   }
 
   const phases = [
-    ["Révision", "Rappelle les notions déjà étudiées.", "Répondent aux questions."],
-    ["Mise en situation", "Présente une situation de départ.", "Observent et réagissent."],
-    ["Recherche / Découverte", "Présente le support et guide la recherche.", "Cherchent et proposent des réponses."],
-    ["Analyse / Réflexion", "Pose des questions et fait comparer les réponses.", "Analysent et expliquent."],
-    ["Institutionnalisation", "Fait formuler et explique la règle.", "Formulent et retiennent la règle."],
-    ["Synthèse / Trace écrite", "Fait formuler la règle et écrit la trace écrite au tableau.", "Formulent la synthèse, lisent et copient la trace écrite dans leurs cahiers."],"Application", "Propose des exercices progressifs.", "Résolvent les exercices."],
-    ["Application", "Propose des exercices progressifs pour vérifier la compréhension.", "Résolvent les exercices individuellement puis corrigent."],["Évaluation", "Propose une tâche individuelle.", "Réalisent le travail individuellement."]
-  ];
-
-  let content = `
-    <h2 class="sheet-title">FICHE PÉDAGOGIQUE</h2>
-    <div class="meta">
-      <p><b>Niveau :</b> ${esc(level)}</p>
-      <p><b>Discipline :</b> ${esc(subject)}</p>
-      <p><b>Activité :</b> ${esc(activity)}</p>
+  ["Révision", "Rappelle les notions déjà étudiées.", "Répondent aux questions."],
+  ["Mise en situation", "Présente une situation de départ.", "Observent et réagissent."],
+  ["Recherche / Découverte", "Présente le support et guide la recherche.", "Cherchent et proposent des réponses."],
+  ["Analyse / Réflexion", "Pose des questions et fait comparer les réponses.", "Analysent et expliquent."],
+  ["Institutionnalisation", "Fait formuler et explique la règle.", "Formulent et retiennent la règle."],
+  ["Synthèse / Trace écrite", "Fait formuler la synthèse et écrit la trace au tableau.", "Formulent, lisent et copient la trace écrite dans leurs cahiers."],
+  ["Application", "Propose des exercices progressifs.", "Résolvent les exercices."],
+  ["Évaluation", "Propose une tâche individuelle.", "Réalisent le travail individuellement."]
+];
       <p><b>Titre :</b> ${esc(title)}</p>
       <p><b>Durée :</b> ${esc(duration)} minutes</p>
       <p><b>Objectif d'apprentissage :</b> ${esc(objective)}</p>
