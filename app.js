@@ -79,7 +79,7 @@ form.addEventListener("submit", function(e) {
 
   content += `
 <h3>SYNTHÈSE / TRACE ÉCRITE</h3>
-<p>Le maître fait formuler la règle ou la notion étudiée. Les élèves recopient la trace écrite dans leurs cahiers.</p>
+<p>${esc(trace || "Aucune trace écrite renseignée.")}</p> Les élèves recopient la trace écrite dans leurs cahiers.</p>
 
 <h3>REMÉDIATION</h3>
 <p>Reprendre la notion avec des exercices adaptés aux difficultés des élèves.</p>
