@@ -39,7 +39,8 @@ form.addEventListener("submit", function(e) {
   ["Synthèse / Trace écrite", "Fait formuler la synthèse et écrit la trace au tableau.", "Formulent, lisent et copient la trace écrite dans leurs cahiers."],
   ["Application", "Propose des exercices progressifs.", "Résolvent les exercices."],
   ["Évaluation", "Propose une tâche individuelle.", "Réalisent le travail individuellement."]
-];let content = `
+];
+  let content = `
 <h2 class="sheet-title">FICHE PÉDAGOGIQUE</h2>
 <div class="meta">
 <p><b>Niveau :</b> ${esc(level)}</p>
