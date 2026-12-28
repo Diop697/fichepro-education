@@ -83,10 +83,12 @@ N'invente pas de références officielles.
     const data = await response.json();
 
     if (!response.ok) {
-      return res.status(response.status).json({
-        error: "Erreur lors de la génération IA."
-      });
-    }
+  console.error("Erreur OpenAI :", response.status, data);
+
+  return res.status(response.status).json({
+    error: data.error?.message || `Erreur OpenAI : ${response.status}`
+  });
+}
 
     const generatedText = (data.output || [])
       .flatMap(item => item.content || [])
